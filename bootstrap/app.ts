@@ -2,8 +2,10 @@ import { dirname } from 'node:path'
 import { Application } from '@orieljs/framework'
 import providers from './providers'
 
-const app = await Application.configure({ basePath: dirname(import.meta.dirname) })
-  .withProviders(providers)
-  .create()
-
-export default app
+/** Builds the application. Each call returns a fresh app (tests need one per test). */
+export function createApplication(): Promise<Application> {
+  return Application.configure({ basePath: dirname(import.meta.dirname) })
+    .withRouting({ web: 'routes/web.ts', console: 'routes/console.ts', health: '/up' })
+    .withProviders(providers)
+    .create()
+}

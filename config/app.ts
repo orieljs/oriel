@@ -6,5 +6,8 @@ export default {
   debug: env('APP_DEBUG', false),
   url: env('APP_URL', 'http://localhost'),
   timezone: 'UTC',
+  locale: env('APP_LOCALE', 'en'),
+  cipher: 'AES-256-GCM',
   key: env('APP_KEY'),
+  previous_keys: String(env('APP_PREVIOUS_KEYS', '')).split(',').filter(Boolean),
 }

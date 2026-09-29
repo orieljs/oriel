@@ -3,3 +3,9 @@ node_modules/
 .env.backup
 storage/logs/*.log
 .DS_Store
+/storage/*.key
+/storage/framework/**/*
+!/storage/framework/**/
+!/storage/framework/**/.gitignore
+/database/*.sqlite*
+/public/storage

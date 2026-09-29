@@ -3,6 +3,7 @@ on: [push, pull_request]
 jobs:
   test:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     strategy:
       fail-fast: false
       matrix:
@@ -22,7 +23,27 @@ jobs:
         if: matrix.runtime != 'bun'
       - run: pnpm test:bun
         if: matrix.runtime == 'bun'
-      - run: pnpm start
+      - run: cp .env.example .env
+      - run: node oriel key:generate
         if: matrix.runtime != 'bun'
-      - run: bun public/index.ts
+      - run: bun oriel key:generate
         if: matrix.runtime == 'bun'
+      - run: node oriel migrate --force
+        if: matrix.runtime != 'bun'
+      - run: bun oriel migrate --force
+        if: matrix.runtime == 'bun'
+      - name: Serve the welcome page
+        if: matrix.runtime != 'bun'
+        run: |
+          (node oriel serve --port=8000 >server.log 2>&1 &) ; for i in $(seq 1 30); do curl -sf --max-time 5 http://127.0.0.1:8000/ >/dev/null && break; sleep 1; done
+          curl -sf --max-time 5 http://127.0.0.1:8000/ | grep -q "Oriel"
+          curl -sf --max-time 5 http://127.0.0.1:8000/up
+      - name: Serve the welcome page (Bun)
+        if: matrix.runtime == 'bun'
+        run: |
+          (bun oriel serve --port=8000 >server.log 2>&1 &) ; for i in $(seq 1 30); do curl -sf --max-time 5 http://127.0.0.1:8000/ >/dev/null && break; sleep 1; done
+          curl -sf --max-time 5 http://127.0.0.1:8000/ | grep -q "Oriel"
+          curl -sf --max-time 5 http://127.0.0.1:8000/up
+      - name: Print the server log
+        if: failure()
+        run: cat server.log || true
