@@ -12,6 +12,7 @@ export default {
     single: { driver: 'single', path, level },
     daily: { driver: 'daily', path, level, days: env('LOG_DAILY_DAYS', 14) },
     stderr: { driver: 'stderr', level },
+    mail: { driver: 'single', path: join(basePath, 'storage/logs/mail.log'), level },
     null: { driver: 'null' },
   },
 }

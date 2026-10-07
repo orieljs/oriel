@@ -1,4 +1,4 @@
-import { config, raw } from '@orieljs/framework'
+import { Auth, config, raw, Route, url } from '@orieljs/framework'
 
 // Inlined: the dev server doesn't serve public/ yet.
 const logo = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 196" width="200" height="196" role="img" aria-label="Oriel">
@@ -37,6 +37,7 @@ const css = `
 * { box-sizing: border-box; margin: 0; }
 html { background: var(--void); }
 body { background: var(--canvas); color: var(--white); font: 400 16px/1.7 var(--sans); max-width: 1200px; margin: 0 auto; min-height: 100vh; }
+header { max-width: 900px; margin: 0 auto; padding: 20px 20px 0; display: flex; justify-content: flex-end; gap: 12px; }
 main { max-width: 900px; margin: 0 auto; padding: 80px 20px; display: grid; gap: 80px; }
 .hero { display: grid; justify-items: center; gap: 32px; text-align: center; }
 .hero svg { width: 180px; height: auto; }
@@ -57,6 +58,23 @@ footer { color: var(--dim); font-size: 14px; text-align: center; padding-bottom:
 @media (max-width: 640px) { .grid { grid-template-columns: 1fr; } }
 `
 
+/** Log in and Register for guests, or Dashboard once signed in, when the app has a login route (the starter kits). */
+async function AuthLinks() {
+  if (!Route.has('login')) return null
+  return (
+    <header>
+      {(await Auth.check()) ? (
+        <a class="pill primary" href={url('/dashboard', {}, false)}>Dashboard</a>
+      ) : (
+        <>
+          <a class="pill ghost" href={url().route('login', undefined, false)}>Log in</a>
+          {Route.has('register') ? <a class="pill primary" href={url().route('register', undefined, false)}>Register</a> : null}
+        </>
+      )}
+    </header>
+  )
+}
+
 export default function Welcome() {
   const name = String(config('app.name', 'Oriel'))
   return (
@@ -69,6 +87,7 @@ export default function Welcome() {
         <style>{raw(css)}</style>
       </head>
       <body>
+        <AuthLinks />
         <main>
           <section class="hero">
             {raw(logo)}

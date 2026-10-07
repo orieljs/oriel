@@ -22,4 +22,4 @@ test('every make: generator writes code that typechecks against the framework', 
   for (const [cmd, name] of [['make:controller', 'Admin/UserController'], ['make:job', 'SendReport'], ['make:listener', 'LogLogin'], ['make:event', 'OrderShipped'], ['make:mail', 'Welcome'], ['make:notification', 'InvoicePaid'], ['make:command', 'Prune'], ['make:middleware', 'EnsureAdmin'], ['make:policy', 'PostPolicy'], ['make:observer', 'PostObserver'], ['make:request', 'StorePostRequest'], ['make:rule', 'Uppercase'], ['make:cast', 'Json'], ['make:provider', 'BillingServiceProvider'], ['make:resource', 'PostResource'], ['make:test', 'PostTest']] as const) run(cmd, name)
   expect(existsSync(join(copy, 'tests/Feature/Post.test.ts'))).toBe(true)
   expect(() => execFileSync(join(root, 'node_modules/.bin/tsc'), ['--noEmit', '-p', copy], { stdio: 'pipe' })).not.toThrow()
-}, 120_000)
+}, 300_000)

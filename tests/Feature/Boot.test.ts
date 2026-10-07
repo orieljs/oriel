@@ -5,7 +5,7 @@ const t = TestCase.boot()
 
 test('the application boots in the testing environment with every framework provider', () => {
   expect(t.app.environment()).toBe('testing')
-  expect(t.app.getProviders()).toHaveLength(21) // 20 framework providers + AppServiceProvider
+  expect(t.app.getProviders()).toHaveLength(23) // 22 framework providers + AppServiceProvider
 })
 
 test('the health route answers', async () => {
