@@ -9,15 +9,15 @@ importers:
   .:
     dependencies:
       '@orieljs/framework':
-        specifier: ^0.1.0-alpha.5
-        version: 0.1.0-alpha.5
+        specifier: ^0.1.0-alpha.6
+        version: 0.1.0-alpha.6
       tsx:
         specifier: 4.23.15
         version: 4.23.15
     devDependencies:
       '@orieljs/vite':
-        specifier: ^0.1.0-alpha.5
-        version: 0.1.0-alpha.5(vite@8.3.1(@types/node@24.13.6)(esbuild@0.28.2)(tsx@4.23.15))
+        specifier: ^0.1.0-alpha.6
+        version: 0.1.0-alpha.6(vite@8.3.1(@types/node@24.13.6)(esbuild@0.28.2)(tsx@4.23.15))
       '@types/node':
         specifier: ^24.13.6
         version: 24.13.6
@@ -377,8 +377,8 @@ packages:
     resolution: {integrity: sha512-miqgmDcvOoAxCf0H3iW2nSd09FFO15geUU30yRNEr2XVXYreErwxAOm1rAKHxNDdjcySA+UTDGMXOWtvFJ3hXQ==}
     engines: {node: '>= 10'}
 
-  '@orieljs/framework@0.1.0-alpha.5':
-    resolution: {integrity: sha512-r/ln8XrZOcIW2/q3x2Sh6q059IcLChAvjyrp3H+RbEodf51BsD9wpx4oopW3ASsHAAj+OAQwBb+W0JCcVXZxhQ==}
+  '@orieljs/framework@0.1.0-alpha.6':
+    resolution: {integrity: sha512-j3yTRokayo/JAStzsGJZaF5YQt+EsXd9wIxeYzfreQoFokUgN9Ls8xk3yc1PFyL/cxHAF6G//1qmeW9NsLR6xg==}
     engines: {node: '>=22'}
     peerDependencies:
       mysql2: ^3.24.4
@@ -389,8 +389,8 @@ packages:
       pg:
         optional: true
 
-  '@orieljs/vite@0.1.0-alpha.5':
-    resolution: {integrity: sha512-BB4EKyUp/tvNrTrHStGk/iXV3R+qf3oQxvQ4Sg5d72V2kcq9mA2YcS6zFMYhJoVTEMxpe28D0qBiTVYNBKUutA==}
+  '@orieljs/vite@0.1.0-alpha.6':
+    resolution: {integrity: sha512-nQoJumljeNG241zL0AjUuokWyXa8sMm8bh5YP5eipU4OCHBbmJrP4l4xNThe1Xdg/TXT13D0NPP1sxdKMvaSDQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     peerDependencies:
       '@analogjs/vite-plugin-angular': ^2.7.5
@@ -1301,7 +1301,7 @@ snapshots:
       '@node-rs/argon2-win32-ia32-msvc': 2.2.1
       '@node-rs/argon2-win32-x64-msvc': 2.2.1
 
-  '@orieljs/framework@0.1.0-alpha.5':
+  '@orieljs/framework@0.1.0-alpha.6':
     dependencies:
       '@aws-sdk/client-s3': 3.1139.0
       '@aws-sdk/s3-request-presigner': 3.1139.0
@@ -1318,7 +1318,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@orieljs/vite@0.1.0-alpha.5(vite@8.3.1(@types/node@24.13.6)(esbuild@0.28.2)(tsx@4.23.15))':
+  '@orieljs/vite@0.1.0-alpha.6(vite@8.3.1(@types/node@24.13.6)(esbuild@0.28.2)(tsx@4.23.15))':
     dependencies:
       '@inertiajs/vite': 3.7.1(vite@8.3.1(@types/node@24.13.6)(esbuild@0.28.2)(tsx@4.23.15))
       typescript: 5.9.3
