@@ -9,15 +9,15 @@ importers:
   .:
     dependencies:
       '@orieljs/framework':
-        specifier: ^0.1.0-alpha.10
-        version: 0.1.0-alpha.10
+        specifier: ^0.1.0-alpha.11
+        version: 0.1.0-alpha.11
       tsx:
         specifier: 4.23.15
         version: 4.23.15
     devDependencies:
       '@orieljs/vite':
-        specifier: ^0.1.0-alpha.10
-        version: 0.1.0-alpha.10(vite@8.3.1(@types/node@24.13.6)(esbuild@0.28.2)(tsx@4.23.15))
+        specifier: ^0.1.0-alpha.11
+        version: 0.1.0-alpha.11(vite@8.3.1(@types/node@24.13.6)(esbuild@0.28.2)(tsx@4.23.15))
       '@types/node':
         specifier: ^24.13.6
         version: 24.13.6
@@ -377,8 +377,8 @@ packages:
     resolution: {integrity: sha512-miqgmDcvOoAxCf0H3iW2nSd09FFO15geUU30yRNEr2XVXYreErwxAOm1rAKHxNDdjcySA+UTDGMXOWtvFJ3hXQ==}
     engines: {node: '>= 10'}
 
-  '@orieljs/framework@0.1.0-alpha.10':
-    resolution: {integrity: sha512-yVJ1N8vQ7U362mTVuU98R79T4Z+oajEh3T5mi6Ylzu8xQcluO3m97HGz2q5R2qB5Ta4N8uV6AENcwK3g7KyHJQ==}
+  '@orieljs/framework@0.1.0-alpha.11':
+    resolution: {integrity: sha512-V7uK2KBxDZw7+OyyARzr5pU2KTdYUP0FDP52vMdutMHTy0libFVfprBQFK417K6sU77wAc05KZW0pVysxJmxQA==}
     engines: {node: '>=22'}
     peerDependencies:
       mysql2: ^3.24.4
@@ -389,8 +389,12 @@ packages:
       pg:
         optional: true
 
-  '@orieljs/vite@0.1.0-alpha.10':
-    resolution: {integrity: sha512-CmQP5uh88bV2L80y0cFRNBfTIde95XWdRq6zti1aW5wVNQ/tw3MeC5zGaXb9EBGQVuZO/oXFsrytqnvZH/IMmw==}
+  '@orieljs/obfuscate@0.1.0-alpha.11':
+    resolution: {integrity: sha512-4riObd2xlzecHnZNwUjoRNgT4jDPGgsg+IdIpSFh6KNhB5fPukQTewLA1xRgdZrttFTEKWrYFZdJOqMniMjTqg==}
+    engines: {node: '>=22'}
+
+  '@orieljs/vite@0.1.0-alpha.11':
+    resolution: {integrity: sha512-i6vTpZHHnmsuYqaRZ7OLrEFZdYAt7ocwvxxnCTYwhCHpBLzgnKbqZk0wDCa1T6AjrUNRvieoifN762G9gU57dA==}
     engines: {node: ^20.19.0 || >=22.12.0}
     peerDependencies:
       '@analogjs/vite-plugin-angular': ^2.7.5
@@ -747,6 +751,9 @@ packages:
 
   magic-string@1.4.2:
     resolution: {integrity: sha512-vG+rjFRj1PqdIBozIxAGMjPlOhaVe+GXpbttY/iSK7rGcJRMlwNJO7dcUwmUqkymsFLJiNGI06t4D7Fr7yRC9g==}
+
+  magic-string@1.4.3:
+    resolution: {integrity: sha512-z12OxmaPGE0F4xlpGdjuAUckipLpQlTAuAmyGhNoD7ODpYUzvDfvtxUbjM/jwznyP178oju/KDdyi220wNJ0RQ==}
 
   ms@2.1.3:
     resolution: {integrity: sha512-6FlzubTLZG3J2a/NVCAleEhjzq5oxgHyaCU9yYXvcLsvoVaHJq/s5xXI6/XXP6tz7R9xAOtHnSO/tXtF3WRTlA==}
@@ -1301,7 +1308,7 @@ snapshots:
       '@node-rs/argon2-win32-ia32-msvc': 2.2.1
       '@node-rs/argon2-win32-x64-msvc': 2.2.1
 
-  '@orieljs/framework@0.1.0-alpha.10':
+  '@orieljs/framework@0.1.0-alpha.11':
     dependencies:
       '@aws-sdk/client-s3': 3.1139.0
       '@aws-sdk/s3-request-presigner': 3.1139.0
@@ -1318,9 +1325,13 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@orieljs/vite@0.1.0-alpha.10(vite@8.3.1(@types/node@24.13.6)(esbuild@0.28.2)(tsx@4.23.15))':
+  '@orieljs/obfuscate@0.1.0-alpha.11': {}
+
+  '@orieljs/vite@0.1.0-alpha.11(vite@8.3.1(@types/node@24.13.6)(esbuild@0.28.2)(tsx@4.23.15))':
     dependencies:
       '@inertiajs/vite': 3.7.1(vite@8.3.1(@types/node@24.13.6)(esbuild@0.28.2)(tsx@4.23.15))
+      '@orieljs/obfuscate': 0.1.0-alpha.11
+      magic-string: 1.4.3
       typescript: 5.9.3
       vite: 8.3.1(@types/node@24.13.6)(esbuild@0.28.2)(tsx@4.23.15)
     transitivePeerDependencies:
@@ -1579,6 +1590,10 @@ snapshots:
   luxon@3.7.2: {}
 
   magic-string@1.4.2:
+    dependencies:
+      '@jridgewell/sourcemap-codec': 1.6.0
+
+  magic-string@1.4.3:
     dependencies:
       '@jridgewell/sourcemap-codec': 1.6.0
 
