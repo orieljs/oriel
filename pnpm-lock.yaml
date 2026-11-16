@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@orieljs/framework':
-        specifier: ^0.1.0-alpha.14
-        version: 0.1.0-alpha.14(@aws-sdk/client-s3@3.1139.0)(@aws-sdk/s3-request-presigner@3.1139.0)(@vercel/blob@2.8.2)(better-sqlite3@13.0.3)
+        specifier: 0.1.0-alpha.15
+        version: 0.1.0-alpha.15(@aws-sdk/client-s3@3.1139.0)(@aws-sdk/s3-request-presigner@3.1139.0)(@vercel/blob@2.8.2)(better-sqlite3@13.0.3)
       better-sqlite3:
         specifier: 13.0.3
         version: 13.0.3
@@ -19,8 +19,8 @@ importers:
         version: 4.23.15
     devDependencies:
       '@orieljs/vite':
-        specifier: ^0.1.0-alpha.14
-        version: 0.1.0-alpha.14(vite@8.3.1(@types/node@24.13.6)(esbuild@0.28.2)(tsx@4.23.15))
+        specifier: 0.1.0-alpha.15
+        version: 0.1.0-alpha.15(vite@8.3.1(@types/node@24.13.6)(esbuild@0.28.2)(tsx@4.23.15))
       '@types/node':
         specifier: ^24.13.6
         version: 24.13.6
@@ -380,8 +380,8 @@ packages:
     resolution: {integrity: sha512-miqgmDcvOoAxCf0H3iW2nSd09FFO15geUU30yRNEr2XVXYreErwxAOm1rAKHxNDdjcySA+UTDGMXOWtvFJ3hXQ==}
     engines: {node: '>= 10'}
 
-  '@orieljs/framework@0.1.0-alpha.14':
-    resolution: {integrity: sha512-V1KCxXl9LT1x4MKL3YHlxsfvIr07r6DUMmH419C7C3xE1StHsTF/xxpbR3eC32OUh3YJF79zGmQ7TUwqKgJ0fg==}
+  '@orieljs/framework@0.1.0-alpha.15':
+    resolution: {integrity: sha512-hQhj8/o5WBKvDyeesHHiVtpv3PbP+9oPF2r9Hqk6OTmnfgFVRMn6dagS/heX2FKfT/FnhnHONT/NsGFwny3PZA==}
     engines: {node: '>=22'}
     peerDependencies:
       '@aws-sdk/client-s3': ^3.1139.0
@@ -404,12 +404,12 @@ packages:
       pg:
         optional: true
 
-  '@orieljs/obfuscate@0.1.0-alpha.14':
-    resolution: {integrity: sha512-gurWE28fUOxEMezmgNx1V+E74UPzgHks7Y226GNwPwU7fm30Y77/BuOVpmOp6wBJ8yFsOS8jfHW04AFS9MRtbw==}
+  '@orieljs/obfuscate@0.1.0-alpha.15':
+    resolution: {integrity: sha512-Bj6tBZEgMMaIQ6msB136u83MVkx1I2tZaqq1j6DAZpFXLYppwL0FUQaTjYvnFP3LSwl3UKUCvLV99X+Vbf8K7g==}
     engines: {node: '>=22'}
 
-  '@orieljs/vite@0.1.0-alpha.14':
-    resolution: {integrity: sha512-hIPDMCvOY+jOJYmbXrXp7C5kBfrZZ/Sx54oRVzy3NaZoz+ilZrAf5DOId3jQ0zWNGR4j+kcOBnluBWk+Dnhezg==}
+  '@orieljs/vite@0.1.0-alpha.15':
+    resolution: {integrity: sha512-0WJtijX5AOQFbzSvhaxuX5ZhPqfu4y1UxlNmih5crmDCLzry4oB3+8Uu2QJRXBbuygOi3kS2fqRXvNKNEZ33+A==}
     engines: {node: ^20.19.0 || >=22.12.0}
     peerDependencies:
       '@analogjs/vite-plugin-angular': ^2.7.5
@@ -1465,7 +1465,7 @@ snapshots:
       '@node-rs/argon2-win32-ia32-msvc': 2.2.1
       '@node-rs/argon2-win32-x64-msvc': 2.2.1
 
-  '@orieljs/framework@0.1.0-alpha.14(@aws-sdk/client-s3@3.1139.0)(@aws-sdk/s3-request-presigner@3.1139.0)(@vercel/blob@2.8.2)(better-sqlite3@13.0.3)':
+  '@orieljs/framework@0.1.0-alpha.15(@aws-sdk/client-s3@3.1139.0)(@aws-sdk/s3-request-presigner@3.1139.0)(@vercel/blob@2.8.2)(better-sqlite3@13.0.3)':
     dependencies:
       '@node-rs/argon2': 2.2.1
       bcryptjs: 3.0.3
@@ -1485,12 +1485,12 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@orieljs/obfuscate@0.1.0-alpha.14': {}
+  '@orieljs/obfuscate@0.1.0-alpha.15': {}
 
-  '@orieljs/vite@0.1.0-alpha.14(vite@8.3.1(@types/node@24.13.6)(esbuild@0.28.2)(tsx@4.23.15))':
+  '@orieljs/vite@0.1.0-alpha.15(vite@8.3.1(@types/node@24.13.6)(esbuild@0.28.2)(tsx@4.23.15))':
     dependencies:
       '@inertiajs/vite': 3.7.1(vite@8.3.1(@types/node@24.13.6)(esbuild@0.28.2)(tsx@4.23.15))
-      '@orieljs/obfuscate': 0.1.0-alpha.14
+      '@orieljs/obfuscate': 0.1.0-alpha.15
       magic-string: 1.4.3
       typescript: 5.9.3
       vite: 8.3.1(@types/node@24.13.6)(esbuild@0.28.2)(tsx@4.23.15)
