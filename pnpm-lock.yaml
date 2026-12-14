@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@orieljs/framework':
-        specifier: 0.1.0-beta.3
-        version: 0.1.0-beta.3(better-sqlite3@13.0.3)(nodemailer@10.3.1)
+        specifier: 0.1.0-beta.4
+        version: 0.1.0-beta.4(better-sqlite3@13.0.3)(nodemailer@10.3.1)
       better-sqlite3:
         specifier: 13.0.3
         version: 13.0.3
@@ -22,8 +22,8 @@ importers:
         version: 4.23.15
     devDependencies:
       '@orieljs/vite':
-        specifier: 0.1.0-beta.3
-        version: 0.1.0-beta.3(vite@8.4.1(@types/node@24.19.4)(esbuild@0.28.2)(tsx@4.23.15))
+        specifier: 0.1.0-beta.4
+        version: 0.1.0-beta.4(vite@8.4.1(@types/node@24.19.4)(esbuild@0.28.2)(tsx@4.23.15))
       '@types/node':
         specifier: ^24.13.6
         version: 24.19.4
@@ -304,8 +304,8 @@ packages:
     resolution: {integrity: sha512-miqgmDcvOoAxCf0H3iW2nSd09FFO15geUU30yRNEr2XVXYreErwxAOm1rAKHxNDdjcySA+UTDGMXOWtvFJ3hXQ==}
     engines: {node: '>= 10'}
 
-  '@orieljs/framework@0.1.0-beta.3':
-    resolution: {integrity: sha512-g6TxF/7zC+Bn+Igg08JuyztNuBBVKBg6jbcdobX6F394r+kCkN01e4e1fC6aIu3xpdDtpQjnvSU2PrWkPHnAFQ==}
+  '@orieljs/framework@0.1.0-beta.4':
+    resolution: {integrity: sha512-O75JZVKcnw2pKn/AHCAiLrzIMpi5auCRyuplaUQYQDouDSIA9a11yxwT2wUzfgx0e+5YKieH9To1DTEogKutFg==}
     engines: {node: '>=22'}
     peerDependencies:
       '@aws-sdk/client-s3': ^3.1139.0
@@ -334,12 +334,12 @@ packages:
       pg:
         optional: true
 
-  '@orieljs/obfuscate@0.1.0-beta.3':
-    resolution: {integrity: sha512-yCtfy+Mxjm669NZIYn1MzRk/jrXBSpVtxEYexmL6SrYXU/ZLwHXislbBYCfycMrVYj2FyDQbnvVey4SgRJJQSw==}
+  '@orieljs/obfuscate@0.1.0-beta.4':
+    resolution: {integrity: sha512-Amgro0pYO4pvMCgdZsqwCRsxBccMvinhZrkeq3C9Y1yZnLL0lPIIhrtEGJkJse2TYWkPDLst3Rwcllg7GRxnRw==}
     engines: {node: '>=22'}
 
-  '@orieljs/vite@0.1.0-beta.3':
-    resolution: {integrity: sha512-Bi6fV++wolya7SVsonoKR5YL/frwwoLa4Jd+ca4I5/ThSmXfgJZtcVCTV5U0/D9xGR567D+E5ftIwst69XHrvg==}
+  '@orieljs/vite@0.1.0-beta.4':
+    resolution: {integrity: sha512-yKHvZcXaXnuhA2f7Uk4eF8p9veUqeHyEDXjsnEHc18y9nWbD920zKHrF1/4/tIta8LCVULaDOZuSA7ZWvsj9GQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     peerDependencies:
       '@analogjs/vite-plugin-angular': ^2.7.5
@@ -1024,7 +1024,7 @@ snapshots:
       '@node-rs/argon2-win32-ia32-msvc': 2.2.1
       '@node-rs/argon2-win32-x64-msvc': 2.2.1
 
-  '@orieljs/framework@0.1.0-beta.3(better-sqlite3@13.0.3)(nodemailer@10.3.1)':
+  '@orieljs/framework@0.1.0-beta.4(better-sqlite3@13.0.3)(nodemailer@10.3.1)':
     dependencies:
       '@node-rs/argon2': 2.2.1
       bcryptjs: 3.0.3
@@ -1038,12 +1038,12 @@ snapshots:
       better-sqlite3: 13.0.3
       nodemailer: 10.3.1
 
-  '@orieljs/obfuscate@0.1.0-beta.3': {}
+  '@orieljs/obfuscate@0.1.0-beta.4': {}
 
-  '@orieljs/vite@0.1.0-beta.3(vite@8.4.1(@types/node@24.19.4)(esbuild@0.28.2)(tsx@4.23.15))':
+  '@orieljs/vite@0.1.0-beta.4(vite@8.4.1(@types/node@24.19.4)(esbuild@0.28.2)(tsx@4.23.15))':
     dependencies:
       '@inertiajs/vite': 3.7.1(vite@8.4.1(@types/node@24.19.4)(esbuild@0.28.2)(tsx@4.23.15))
-      '@orieljs/obfuscate': 0.1.0-beta.3
+      '@orieljs/obfuscate': 0.1.0-beta.4
       magic-string: 1.4.3
       typescript: 5.9.3
       vite: 8.4.1(@types/node@24.19.4)(esbuild@0.28.2)(tsx@4.23.15)
